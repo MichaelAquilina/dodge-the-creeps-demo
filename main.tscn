@@ -34,6 +34,7 @@ script = ExtResource("1_0xm2m")
 mob_scene = ExtResource("2_1bvp3")
 
 [node name="Player" parent="." instance=ExtResource("2_h2yge")]
+z_index = 1
 
 [node name="MobTimer" type="Timer" parent="."]
 wait_time = 0.5
