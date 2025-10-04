@@ -30,6 +30,10 @@ func new_game() -> void:
 
 
 func _on_mob_timer_timeout() -> void:
+	# Difficulty scaling based on score
+	if randi() % 100 > score:
+		return
+
 	var mob = mob_scene.instantiate()
 	var mob_spawn_location = $MobPath/MobSpawnLocation
 	mob_spawn_location.progress_ratio = randf()
