@@ -10,6 +10,8 @@ func _ready() -> void:
 
 
 func game_over() -> void:
+	$GameOverMusic.play()
+	$Music.stop()
 	$ScoreTimer.stop()
 	$MobTimer.stop()
 	$HUD.show_game_over()
@@ -17,6 +19,8 @@ func game_over() -> void:
 
 func new_game() -> void:
 	score = 0
+	$Music.play()
+	$GameOverMusic.stop()
 	$Player.show()
 	$HUD/ScoreLabel.show()
 	$HUD.update_score(score)
